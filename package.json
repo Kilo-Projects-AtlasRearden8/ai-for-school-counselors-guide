@@ -1,0 +1,10 @@
+{
+  "name": "ai-for-school-counselors-guide",
+  "version": "1.0.0",
+  "description": "Beginner AI manual for school counselors: recommendation letters, student summary notes, event flyers, and parent emails with free AI. By Asdale Dynamics, LLC.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/"
+  }
+}
