@@ -96,3 +96,18 @@ article th { background: var(--soft); }
   article h1 { font-size: 1.5rem; }
   main { padding: 1.25rem 0.75rem 3rem; }
 }
+
+/* Print: clean, nav/header/footer removed, templates readable */
+@media print {
+  body { background: #fff; color: #000; font-size: 11pt; line-height: 1.4; }
+  .site-header, .site-nav, .site-footer, .btn, .small { display: none !important; }
+  main { max-width: 100%; margin: 0; padding: 0; }
+  article { padding: 0; }
+  article h2 { border-bottom: 1px solid #000; page-break-after: avoid; }
+  article h3 { page-break-after: avoid; }
+  .callout { border: 1px solid #000; background: #faf3dc !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  pre { border: 1px solid #000; white-space: pre-wrap; word-wrap: break-word; page-break-inside: avoid; }
+  a[href]:after { content: " (" attr(href) ")"; font-size: 8pt; color: #555; }
+  a[href^="#"], a[href^="http"] { text-decoration: none; }
+  a[href^="#"]:after, a[href^="http"]:after { content: ""; }
+}
